@@ -4,3 +4,13 @@
 __pycache__/
 *.py[cod]
 .venv/
+
+# Local handwriting data and per-image outputs
+/EMNIST-*/data/
+/EMNIST-*/run/
+/EMNIST-*/cache/
+/EMNIST-*/checkpoints/
+/EMNIST-*/compact_train.npy
+/EMNIST-*/*.zip
+/EMNIST-*/results/*.npz
+/EMNIST-*/results/*.npy

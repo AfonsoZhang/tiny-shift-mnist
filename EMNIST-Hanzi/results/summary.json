@@ -1,0 +1,882 @@
+{
+  "classes": 3817,
+  "train": 1596505,
+  "test": 340882,
+  "panel": 17078,
+  "intact_pairs": 712867,
+  "python": "3.12.10",
+  "numpy": "2.5.0",
+  "seed": 3817,
+  "models": {
+    "mag154": {
+      "bytes": 154,
+      "sha256": "af085c70a267c498cbb7ee6ac3471937ff65c465ee449c06391c053be13f569a",
+      "groups": {
+        "all": {
+          "n": 340882,
+          "correct": 12553,
+          "clean_pct": 3.682506,
+          "macro_pct": 0.06549,
+          "zero_recall": 3807,
+          "panel": 17078,
+          "panel_clean_pct": 3.577702,
+          "mean81_pct": 3.539822,
+          "worst_pct": 3.431315,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 712867,
+          "intact_flips": 0,
+          "all_flips": 48186,
+          "all_correct_pct": 2.869188
+        },
+        "hanzi": {
+          "n": 224559,
+          "correct": 0,
+          "clean_pct": 0.0,
+          "macro_pct": 0.0,
+          "zero_recall": 3755,
+          "panel": 11265,
+          "panel_clean_pct": 0.0,
+          "mean81_pct": 0.0,
+          "worst_pct": 0.0,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 544655,
+          "intact_flips": 0,
+          "all_flips": 30002,
+          "all_correct_pct": 0.0
+        },
+        "emnist": {
+          "n": 116323,
+          "correct": 12553,
+          "clean_pct": 10.791503,
+          "macro_pct": 4.031862,
+          "zero_recall": 52,
+          "panel": 5813,
+          "panel_clean_pct": 10.510924,
+          "mean81_pct": 10.399636,
+          "worst_pct": 10.080853,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 168212,
+          "intact_flips": 0,
+          "all_flips": 18184,
+          "all_correct_pct": 8.429382
+        },
+        "digits": {
+          "n": 57918,
+          "correct": 11329,
+          "clean_pct": 19.560413,
+          "macro_pct": 19.709048,
+          "zero_recall": 3,
+          "panel": 2895,
+          "panel_clean_pct": 19.032815,
+          "mean81_pct": 18.743683,
+          "worst_pct": 17.996546,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 83023,
+          "intact_flips": 0,
+          "all_flips": 9962,
+          "all_correct_pct": 14.956822
+        },
+        "uppercase": {
+          "n": 31346,
+          "correct": 3,
+          "clean_pct": 0.009571,
+          "macro_pct": 0.009833,
+          "zero_recall": 24,
+          "panel": 1566,
+          "panel_clean_pct": 0.0,
+          "mean81_pct": 0.0,
+          "worst_pct": 0.0,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 44171,
+          "intact_flips": 0,
+          "all_flips": 4643,
+          "all_correct_pct": 0.0
+        },
+        "lowercase": {
+          "n": 27059,
+          "correct": 1221,
+          "clean_pct": 4.512362,
+          "macro_pct": 2.024204,
+          "zero_recall": 25,
+          "panel": 1352,
+          "panel_clean_pct": 4.43787,
+          "mean81_pct": 4.578494,
+          "worst_pct": 4.43787,
+          "worst_dy_dx": [
+            -2,
+            -2
+          ],
+          "intact_pairs": 41018,
+          "intact_flips": 0,
+          "all_flips": 3579,
+          "all_correct_pct": 4.215976
+        }
+      },
+      "hanzi_as_emnist": 224559,
+      "emnist_as_hanzi": 0,
+      "top_hanzi_confusions": [
+        [
+          "瘪",
+          "8",
+          54
+        ],
+        [
+          "藤",
+          "8",
+          54
+        ],
+        [
+          "土",
+          "2",
+          53
+        ],
+        [
+          "巍",
+          "8",
+          52
+        ],
+        [
+          "节",
+          "r",
+          51
+        ],
+        [
+          "年",
+          "r",
+          51
+        ],
+        [
+          "圈",
+          "8",
+          51
+        ],
+        [
+          "舞",
+          "8",
+          51
+        ],
+        [
+          "一",
+          "5",
+          51
+        ],
+        [
+          "厂",
+          "2",
+          50
+        ]
+      ]
+    },
+    "phase301": {
+      "bytes": 301,
+      "sha256": "590c0e61ebd160fa6c819945710d4deb234aa40d8be5c056f4f19065d46b9eed",
+      "groups": {
+        "all": {
+          "n": 340882,
+          "correct": 43475,
+          "clean_pct": 12.75368,
+          "macro_pct": 0.218317,
+          "zero_recall": 3789,
+          "panel": 17078,
+          "panel_clean_pct": 12.606863,
+          "mean81_pct": 12.522428,
+          "worst_pct": 11.851505,
+          "worst_dy_dx": [
+            -4,
+            4
+          ],
+          "intact_pairs": 712867,
+          "intact_flips": 0,
+          "all_flips": 50243,
+          "all_correct_pct": 10.756529
+        },
+        "hanzi": {
+          "n": 224559,
+          "correct": 0,
+          "clean_pct": 0.0,
+          "macro_pct": 0.0,
+          "zero_recall": 3755,
+          "panel": 11265,
+          "panel_clean_pct": 0.0,
+          "mean81_pct": 0.0,
+          "worst_pct": 0.0,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 544655,
+          "intact_flips": 0,
+          "all_flips": 32079,
+          "all_correct_pct": 0.0
+        },
+        "emnist": {
+          "n": 116323,
+          "correct": 43475,
+          "clean_pct": 37.37438,
+          "macro_pct": 13.440559,
+          "zero_recall": 34,
+          "panel": 5813,
+          "panel_clean_pct": 37.037674,
+          "mean81_pct": 36.789614,
+          "worst_pct": 34.81851,
+          "worst_dy_dx": [
+            -4,
+            4
+          ],
+          "intact_pairs": 168212,
+          "intact_flips": 0,
+          "all_flips": 18164,
+          "all_correct_pct": 31.601583
+        },
+        "digits": {
+          "n": 57918,
+          "correct": 40732,
+          "clean_pct": 70.327014,
+          "macro_pct": 69.869655,
+          "zero_recall": 0,
+          "panel": 2895,
+          "panel_clean_pct": 70.086356,
+          "mean81_pct": 69.502974,
+          "worst_pct": 65.181347,
+          "worst_dy_dx": [
+            -4,
+            4
+          ],
+          "intact_pairs": 83023,
+          "intact_flips": 0,
+          "all_flips": 7990,
+          "all_correct_pct": 59.930915
+        },
+        "uppercase": {
+          "n": 31346,
+          "correct": 1362,
+          "clean_pct": 4.345052,
+          "macro_pct": 2.825969,
+          "zero_recall": 14,
+          "panel": 1566,
+          "panel_clean_pct": 4.086845,
+          "mean81_pct": 4.231115,
+          "worst_pct": 3.959132,
+          "worst_dy_dx": [
+            -2,
+            -3
+          ],
+          "intact_pairs": 44171,
+          "intact_flips": 0,
+          "all_flips": 6241,
+          "all_correct_pct": 3.001277
+        },
+        "lowercase": {
+          "n": 27059,
+          "correct": 1381,
+          "clean_pct": 5.103662,
+          "macro_pct": 2.351651,
+          "zero_recall": 20,
+          "panel": 1352,
+          "panel_clean_pct": 4.43787,
+          "mean81_pct": 4.453393,
+          "worst_pct": 4.215976,
+          "worst_dy_dx": [
+            3,
+            -4
+          ],
+          "intact_pairs": 41018,
+          "intact_flips": 0,
+          "all_flips": 3933,
+          "all_correct_pct": 4.068047
+        }
+      },
+      "hanzi_as_emnist": 224558,
+      "emnist_as_hanzi": 3,
+      "top_hanzi_confusions": [
+        [
+          "白",
+          "6",
+          54
+        ],
+        [
+          "留",
+          "8",
+          53
+        ],
+        [
+          "某",
+          "1",
+          50
+        ],
+        [
+          "固",
+          "8",
+          49
+        ],
+        [
+          "能",
+          "8",
+          49
+        ],
+        [
+          "圈",
+          "8",
+          49
+        ],
+        [
+          "吐",
+          "7",
+          49
+        ],
+        [
+          "研",
+          "7",
+          49
+        ],
+        [
+          "卞",
+          "3",
+          48
+        ],
+        [
+          "戳",
+          "8",
+          48
+        ]
+      ]
+    },
+    "phase360": {
+      "bytes": 360,
+      "sha256": "9cb75bdb71fab418aa38eac334a4e70ae1eb9ffb69f004acf5e5f1058aa8323e",
+      "groups": {
+        "all": {
+          "n": 340882,
+          "correct": 49374,
+          "clean_pct": 14.484191,
+          "macro_pct": 0.255302,
+          "zero_recall": 3781,
+          "panel": 17078,
+          "panel_clean_pct": 14.761682,
+          "mean81_pct": 14.692717,
+          "worst_pct": 14.193699,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 712867,
+          "intact_flips": 0,
+          "all_flips": 48748,
+          "all_correct_pct": 13.092868
+        },
+        "hanzi": {
+          "n": 224559,
+          "correct": 0,
+          "clean_pct": 0.0,
+          "macro_pct": 0.0,
+          "zero_recall": 3755,
+          "panel": 11265,
+          "panel_clean_pct": 0.0,
+          "mean81_pct": 0.0,
+          "worst_pct": 0.0,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 544655,
+          "intact_flips": 0,
+          "all_flips": 31669,
+          "all_correct_pct": 0.0
+        },
+        "emnist": {
+          "n": 116323,
+          "correct": 49374,
+          "clean_pct": 42.445604,
+          "macro_pct": 15.717514,
+          "zero_recall": 26,
+          "panel": 5813,
+          "panel_clean_pct": 43.368312,
+          "mean81_pct": 43.165701,
+          "worst_pct": 41.699639,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 168212,
+          "intact_flips": 0,
+          "all_flips": 17079,
+          "all_correct_pct": 38.465508
+        },
+        "digits": {
+          "n": 57918,
+          "correct": 44977,
+          "clean_pct": 77.656342,
+          "macro_pct": 77.499487,
+          "zero_recall": 0,
+          "panel": 2895,
+          "panel_clean_pct": 78.894646,
+          "mean81_pct": 78.627689,
+          "worst_pct": 75.716753,
+          "worst_dy_dx": [
+            -4,
+            -2
+          ],
+          "intact_pairs": 83023,
+          "intact_flips": 0,
+          "all_flips": 6301,
+          "all_correct_pct": 71.468048
+        },
+        "uppercase": {
+          "n": 31346,
+          "correct": 1913,
+          "clean_pct": 6.102852,
+          "macro_pct": 4.985521,
+          "zero_recall": 6,
+          "panel": 1566,
+          "panel_clean_pct": 6.832695,
+          "mean81_pct": 6.69079,
+          "worst_pct": 5.236271,
+          "worst_dy_dx": [
+            4,
+            -4
+          ],
+          "intact_pairs": 44171,
+          "intact_flips": 0,
+          "all_flips": 6607,
+          "all_correct_pct": 3.831418
+        },
+        "lowercase": {
+          "n": 27059,
+          "correct": 2484,
+          "clean_pct": 9.17994,
+          "macro_pct": 2.687209,
+          "zero_recall": 20,
+          "panel": 1352,
+          "panel_clean_pct": 9.615385,
+          "mean81_pct": 9.48024,
+          "worst_pct": 8.727811,
+          "worst_dy_dx": [
+            4,
+            -4
+          ],
+          "intact_pairs": 41018,
+          "intact_flips": 0,
+          "all_flips": 4171,
+          "all_correct_pct": 7.914201
+        }
+      },
+      "hanzi_as_emnist": 224559,
+      "emnist_as_hanzi": 0,
+      "top_hanzi_confusions": [
+        [
+          "搁",
+          "R",
+          58
+        ],
+        [
+          "猴",
+          "R",
+          58
+        ],
+        [
+          "倾",
+          "R",
+          58
+        ],
+        [
+          "撤",
+          "R",
+          57
+        ],
+        [
+          "墩",
+          "R",
+          57
+        ],
+        [
+          "候",
+          "R",
+          57
+        ],
+        [
+          "稼",
+          "R",
+          57
+        ],
+        [
+          "掏",
+          "R",
+          57
+        ],
+        [
+          "振",
+          "R",
+          57
+        ],
+        [
+          "贩",
+          "R",
+          57
+        ]
+      ]
+    },
+    "g": {
+      "bytes": 717596,
+      "sha256": "2a25e1efda33306f6a62fe690ee224aff109c2a0e36fd81c67ec40e79484d100",
+      "groups": {
+        "all": {
+          "n": 340882,
+          "correct": 203064,
+          "clean_pct": 59.570174,
+          "macro_pct": 47.80849,
+          "zero_recall": 0,
+          "panel": 17078,
+          "panel_clean_pct": 59.74353,
+          "mean81_pct": 59.219572,
+          "worst_pct": 56.903619,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 712867,
+          "intact_flips": 0,
+          "all_flips": 62877,
+          "all_correct_pct": 49.291486
+        },
+        "hanzi": {
+          "n": 224559,
+          "correct": 106575,
+          "clean_pct": 47.459688,
+          "macro_pct": 47.460774,
+          "zero_recall": 0,
+          "panel": 11265,
+          "panel_clean_pct": 47.616511,
+          "mean81_pct": 47.167617,
+          "worst_pct": 44.731469,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 544655,
+          "intact_flips": 0,
+          "all_flips": 52381,
+          "all_correct_pct": 35.570351
+        },
+        "emnist": {
+          "n": 116323,
+          "correct": 96489,
+          "clean_pct": 82.949202,
+          "macro_pct": 68.867727,
+          "zero_recall": 0,
+          "panel": 5813,
+          "panel_clean_pct": 83.244452,
+          "mean81_pct": 82.575029,
+          "worst_pct": 80.492001,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 168212,
+          "intact_flips": 0,
+          "all_flips": 10496,
+          "all_correct_pct": 75.881645
+        },
+        "digits": {
+          "n": 57918,
+          "correct": 53787,
+          "clean_pct": 92.867502,
+          "macro_pct": 92.828811,
+          "zero_recall": 0,
+          "panel": 2895,
+          "panel_clean_pct": 93.229706,
+          "mean81_pct": 92.307299,
+          "worst_pct": 89.70639,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 83023,
+          "intact_flips": 0,
+          "all_flips": 3674,
+          "all_correct_pct": 85.906736
+        },
+        "uppercase": {
+          "n": 31346,
+          "correct": 24331,
+          "clean_pct": 77.620749,
+          "macro_pct": 79.142751,
+          "zero_recall": 0,
+          "panel": 1566,
+          "panel_clean_pct": 79.054917,
+          "mean81_pct": 78.719865,
+          "worst_pct": 77.139208,
+          "worst_dy_dx": [
+            3,
+            4
+          ],
+          "intact_pairs": 44171,
+          "intact_flips": 0,
+          "all_flips": 3710,
+          "all_correct_pct": 71.072797
+        },
+        "lowercase": {
+          "n": 27059,
+          "correct": 18371,
+          "clean_pct": 67.892383,
+          "macro_pct": 49.3769,
+          "zero_recall": 0,
+          "panel": 1352,
+          "panel_clean_pct": 66.715976,
+          "mean81_pct": 66.200964,
+          "worst_pct": 63.535503,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 41018,
+          "intact_flips": 0,
+          "all_flips": 3112,
+          "all_correct_pct": 59.985207
+        }
+      },
+      "hanzi_as_emnist": 5867,
+      "emnist_as_hanzi": 601,
+      "top_hanzi_confusions": [
+        [
+          "乞",
+          "气",
+          27
+        ],
+        [
+          "呜",
+          "鸣",
+          24
+        ],
+        [
+          "酉",
+          "西",
+          22
+        ],
+        [
+          "诞",
+          "涎",
+          21
+        ],
+        [
+          "秧",
+          "秩",
+          19
+        ],
+        [
+          "抉",
+          "扶",
+          19
+        ],
+        [
+          "怒",
+          "恕",
+          18
+        ],
+        [
+          "池",
+          "泄",
+          18
+        ],
+        [
+          "己",
+          "已",
+          18
+        ],
+        [
+          "乌",
+          "鸟",
+          17
+        ]
+      ]
+    },
+    "b": {
+      "bytes": 2442880,
+      "sha256": "702c0603b663c2063bb09cc87042e3e723ccd758fe59fa095411ccb72229d6b2",
+      "groups": {
+        "all": {
+          "n": 340882,
+          "correct": 164258,
+          "clean_pct": 48.186176,
+          "macro_pct": 31.619598,
+          "zero_recall": 0,
+          "panel": 17078,
+          "panel_clean_pct": 48.43073,
+          "mean81_pct": 47.82147,
+          "worst_pct": 45.608385,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 712867,
+          "intact_flips": 0,
+          "all_flips": 84702,
+          "all_correct_pct": 38.716477
+        },
+        "hanzi": {
+          "n": 224559,
+          "correct": 69624,
+          "clean_pct": 31.004769,
+          "macro_pct": 31.004966,
+          "zero_recall": 0,
+          "panel": 11265,
+          "panel_clean_pct": 31.584554,
+          "mean81_pct": 31.110782,
+          "worst_pct": 29.027963,
+          "worst_dy_dx": [
+            4,
+            -4
+          ],
+          "intact_pairs": 544655,
+          "intact_flips": 0,
+          "all_flips": 73076,
+          "all_correct_pct": 21.136263
+        },
+        "emnist": {
+          "n": 116323,
+          "correct": 94634,
+          "clean_pct": 81.354504,
+          "macro_pct": 68.844459,
+          "zero_recall": 0,
+          "panel": 5813,
+          "panel_clean_pct": 81.076897,
+          "mean81_pct": 80.205075,
+          "worst_pct": 77.705144,
+          "worst_dy_dx": [
+            -4,
+            4
+          ],
+          "intact_pairs": 168212,
+          "intact_flips": 0,
+          "all_flips": 11626,
+          "all_correct_pct": 72.785137
+        },
+        "digits": {
+          "n": 57918,
+          "correct": 51169,
+          "clean_pct": 88.347319,
+          "macro_pct": 88.713529,
+          "zero_recall": 0,
+          "panel": 2895,
+          "panel_clean_pct": 88.497409,
+          "mean81_pct": 87.657733,
+          "worst_pct": 85.043178,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 83023,
+          "intact_flips": 0,
+          "all_flips": 3510,
+          "all_correct_pct": 81.7962
+        },
+        "uppercase": {
+          "n": 31346,
+          "correct": 24234,
+          "clean_pct": 77.3113,
+          "macro_pct": 79.093556,
+          "zero_recall": 0,
+          "panel": 1566,
+          "panel_clean_pct": 77.203065,
+          "mean81_pct": 75.62162,
+          "worst_pct": 71.392082,
+          "worst_dy_dx": [
+            4,
+            4
+          ],
+          "intact_pairs": 44171,
+          "intact_flips": 0,
+          "all_flips": 4935,
+          "all_correct_pct": 63.793103
+        },
+        "lowercase": {
+          "n": 27059,
+          "correct": 19231,
+          "clean_pct": 71.070623,
+          "macro_pct": 50.953412,
+          "zero_recall": 0,
+          "panel": 1352,
+          "panel_clean_pct": 69.674556,
+          "mean81_pct": 69.555848,
+          "worst_pct": 67.899408,
+          "worst_dy_dx": [
+            -4,
+            -4
+          ],
+          "intact_pairs": 41018,
+          "intact_flips": 0,
+          "all_flips": 3181,
+          "all_correct_pct": 63.905325
+        }
+      },
+      "hanzi_as_emnist": 7212,
+      "emnist_as_hanzi": 1051,
+      "top_hanzi_confusions": [
+        [
+          "申",
+          "中",
+          18
+        ],
+        [
+          "酉",
+          "西",
+          15
+        ],
+        [
+          "一",
+          "二",
+          14
+        ],
+        [
+          "谰",
+          "澜",
+          13
+        ],
+        [
+          "汁",
+          "计",
+          13
+        ],
+        [
+          "之",
+          "2",
+          13
+        ],
+        [
+          "谆",
+          "淳",
+          13
+        ],
+        [
+          "已",
+          "己",
+          13
+        ],
+        [
+          "汀",
+          "订",
+          13
+        ],
+        [
+          "什",
+          "仟",
+          13
+        ]
+      ]
+    }
+  }
+}

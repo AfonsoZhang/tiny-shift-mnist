@@ -1,12 +1,31 @@
 # Tiny Shift MNIST
 
-[中文说明](README.zh-CN.md) · [358-byte source](phase358.py) · [Per-position results](results/positions.csv) · [MIT](LICENSE)
+[中文说明](README.zh-CN.md) · [MNIST](results/metrics.json) · [EMNIST ByClass](EMNIST-ByClass/README.md) · [EMNIST + Hanzi](EMNIST-Hanzi/README.md) · [MIT](LICENSE)
 
-How small can a digit classifier be if the digit can move? A **358-byte NumPy program**, including its weights, gets at least **95.25%** accuracy at each of 81 positions on the MNIST test set. It uses Fourier phase to compensate for position without computing a centroid or moving the input.
+**Can a few hundred bytes recognize a character anywhere on a 28 × 28 canvas?** We tested five models per task, starting with digits, then adding uppercase and lowercase letters, then 3,755 handwritten Chinese characters. The same prediction can survive every intact shift and still be wrong.
 
-Of the five programs here, **299 bytes** is the smallest that clears 95% on both the original images and the grid average. The 154-byte challenge remains open.
+## Selected results across three tasks
 
-## Results on 10,000 digits
+| Task | Classes | Size | Full test | 81-position mean | Worst position |
+|:--|--:|--:|--:|--:|--:|
+| MNIST | 10 | [358 B](phase358.py) | 95.95% | 95.84% | 95.25% |
+| EMNIST | 62 | [358 B](EMNIST-ByClass/models/phase358.py) | 56.11% | 55.85% | 54.23% |
+| EMNIST | 62 | [INT8 · 39,680 B](EMNIST-ByClass/models/bispectrum.bin) | 83.29% | 82.81% | 81.22% |
+| EMNIST + Hanzi | 3,817 | [360 B](EMNIST-Hanzi/models/phase360.py) | 14.48% | 14.69% | 14.19% |
+| EMNIST + Hanzi | 3,817 | [INT8 · 717,596 B](EMNIST-Hanzi/models/g.bin) | 59.57% | 59.22% | 56.90% |
+
+The compact entries count **source and embedded weights**. The INT8 entries count **parameters only**. The 62-class INT8 row uses bispectrum features. The 3,817-class INT8 row uses phase compensation. Each task has separately fitted weights.
+
+- **[Letters](EMNIST-ByClass/README.md)** — On the 58,405 letter images alone, the 358-byte program got 31.17% correct and the INT8 bispectrum model got 74.08%. Both chose among all 62 labels, with case preserved.
+- **[Hanzi](EMNIST-Hanzi/README.md)** — All three compact programs got **0 of 224,559** Chinese characters right. The 360-byte program never predicted a Hanzi label, even on a Hanzi input. The INT8 phase model got **106,575 right (47.46%)** while choosing among all 3,817 labels.
+
+The full test sets contain 10,000, 116,323 and 340,882 images respectively. MNIST and EMNIST use the full sets for every shift. The joint task uses a fixed **17,078-image stratified sample** for the grid. Its INT8 phase score at the original position on that sample is 59.74%. Hanzi trajectories were normalized for position and scale when rendered, before any shifts. Differences in sampling, handwriting sources and training also affect the comparison.
+
+Run `python check_extensions.py` at the repository root to check the ten new model files and the class and position counts against the published summaries. This uses only the Python standard library. Both experiment directories contain data preparation instructions, training code, weights, evaluation scripts and offline reports.
+
+## MNIST digits
+
+The [358-byte program](phase358.py) uses Fourier phase to compensate for position without computing a centroid or moving the image. Of the five digit programs below, **299 bytes** is the smallest that clears 95% on both original accuracy and the grid average. The 154-byte challenge remains open.
 
 | Program | Total bytes | Weight bytes included | Original | Grid mean | Worst position | Correct at all 81 |
 |:--|--:|--:|--:|--:|--:|--:|
@@ -22,7 +41,7 @@ The last two columns answer different questions. At the hardest position for `ph
 - **Consistency.** Of 800,000 nonzero shifts, 680,774 preserved every nonzero pixel. Each program changed its prediction **zero times** on those pairs. A consistently wrong prediction still counts as consistent.
 - **Size.** Count the exact ASCII file including its NumPy import, preprocessing, weight string, scoring and assignment to `p`. The caller supplies a single 28 × 28 `uint8` array `X` with black background. Python, NumPy, training and evaluation are outside that budget. Keep LF line endings and no final newline in the five classifiers.
 
-## Try five images
+### Try five MNIST images
 
 Use a clean 64-bit Python environment. The reference run used Python 3.12.10 and NumPy 2.5.0 on CPU.
 
@@ -45,7 +64,7 @@ for dy, dx in [(0, 0), (2, -3), (4, 4)]:
 print("Labels", y[:5])
 ```
 
-## Reproduce the table
+### Reproduce the MNIST table
 
 ```bash
 python literal_check.py
@@ -59,7 +78,7 @@ python verify.py
 
 Generated predictions and summaries stay in `run/`. The reference files in `results/` are kept separate. If automatic download fails, place the two original `t10k-*.gz` files from [fgnt/mnist](https://github.com/fgnt/mnist) in `data/` and run `python download.py` to verify them.
 
-## How the programs work
+### How the digit programs work
 
 `mag153.py` keeps 72 Fourier magnitudes. This removes shift-related phase but also loses information about orientation. The other programs multiply the image by nested gradients, transform the result and use the first horizontal and vertical Fourier harmonics of the image to cancel the phase shift. A two-pixel zero border supports the finite differences. The 260-byte variant keeps real parts only. The larger variants use both real and imaginary components.
 
@@ -76,7 +95,7 @@ Pass any of the five program names without `.py`, or omit names to fit all five.
 
 The first 50,000 training images were used for fitting and the last 10,000 for validation. The published results use the five frozen programs. Earlier experiments used the same public test set, so these numbers are exploratory benchmark results.
 
-## Open challenge
+## MNIST challenge
 
 Can a program fit in **154 bytes including weights**, reach **95% original accuracy** and keep every prediction unchanged on the intact pairs above? Include byte counts, evaluation code, worst-position accuracy and how you selected the model. Use the same raw input, avoid external weights, explicit recentering and position search, and keep the test set out of fitting.
 
@@ -84,4 +103,8 @@ These experiments establish no size lower bound. Phase compensation requires non
 
 ## License and data
 
-The project code and embedded weights are available under the [MIT License](LICENSE). MNIST was assembled from NIST data by Yann LeCun, Corinna Cortes and Christopher J. C. Burges. The dataset is downloaded separately and retains its own [terms](https://keras.io/api/datasets/mnist/). The repository contains aggregate results only.
+The project code is released under the [MIT License](LICENSE). The datasets are obtained separately and retain their own terms. No handwriting samples, trajectories or per-image labels are distributed here.
+
+- [MNIST](https://keras.io/api/datasets/mnist/) was assembled from NIST data by Yann LeCun, Corinna Cortes and Christopher J. C. Burges.
+- [EMNIST ByClass](https://www.nist.gov/itl/products-and-services/emnist-dataset) — G. Cohen et al., *EMNIST: Extending MNIST to handwritten letters*, IJCNN 2017.
+- [CASIA-OLHWDB1.1](https://nlpr.ia.ac.cn/databases/handwriting/Download.html) — see the [academic research terms](https://nlpr.ia.ac.cn/databases/handwriting/Application_form.html). C.-L. Liu, F. Yin, D.-H. Wang and Q.-F. Wang, *CASIA Online and Offline Chinese Handwriting Databases*, ICDAR 2011, pp. 37–41.

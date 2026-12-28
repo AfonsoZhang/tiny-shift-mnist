@@ -1,0 +1,26 @@
+{
+  "mag154": {
+    "features": 72,
+    "zero_on_every_hanzi": 66,
+    "smallest_hanzi_exponent": 71,
+    "hanzi_predictions_across_all_images": 0,
+    "hanzi_predictions_on_hanzi": 0,
+    "unique_predictions": 20
+  },
+  "phase301": {
+    "features": 120,
+    "zero_on_every_hanzi": 96,
+    "smallest_hanzi_exponent": 73,
+    "hanzi_predictions_across_all_images": 4,
+    "hanzi_predictions_on_hanzi": 1,
+    "unique_predictions": 56
+  },
+  "phase360": {
+    "features": 180,
+    "zero_on_every_hanzi": 165,
+    "smallest_hanzi_exponent": 73,
+    "hanzi_predictions_across_all_images": 0,
+    "hanzi_predictions_on_hanzi": 0,
+    "unique_predictions": 52
+  }
+}

@@ -1,0 +1,629 @@
+{
+  "test": 116323,
+  "train": 697932,
+  "python": "3.12.10",
+  "numpy": "2.5.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "labels": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+  "position_count": 81,
+  "nontrivial_pair_count": 9305840,
+  "intact_pairs": 3373167,
+  "all_positions_intact_images": 0,
+  "models": {
+    "mag153": {
+      "bytes": 153,
+      "sha256": "4c2fa24c934bb32713e59f15694f006a87c6c9406d4de552290691cd98a5a607",
+      "clean_correct": 19947,
+      "clean_pct": 17.147942,
+      "macro_recall_pct": 5.639451,
+      "right2_pct": 17.145362,
+      "down3_pct": 17.308701,
+      "mean_81_pct": 17.148769,
+      "worst_pct": 16.711226,
+      "worst_dy_dx": [
+        -4,
+        4
+      ],
+      "all_positions_correct_pct": 13.085976,
+      "intact_flips": 0,
+      "intact_consistency_pct": 100.0,
+      "intact_accuracy_pct": 17.756518,
+      "cropped_accuracy_pct": 16.803235,
+      "original_accuracy_on_cropped_pairs_pct": 16.80192,
+      "all_flips": 639392,
+      "groups": {
+        "digits": {
+          "n": 57918,
+          "correct": 19671,
+          "accuracy_pct": 33.963535
+        },
+        "upper": {
+          "n": 31346,
+          "correct": 260,
+          "accuracy_pct": 0.829452
+        },
+        "lower": {
+          "n": 27059,
+          "correct": 16,
+          "accuracy_pct": 0.05913
+        },
+        "letters": {
+          "n": 58405,
+          "correct": 276,
+          "accuracy_pct": 0.472562
+        }
+      },
+      "clean_case_only_errors": 43,
+      "clean_casefold_rescore_pct": 17.184908,
+      "top_errors": [
+        [
+          "l",
+          "1",
+          2021
+        ],
+        [
+          "2",
+          "3",
+          1741
+        ],
+        [
+          "e",
+          "5",
+          1698
+        ],
+        [
+          "S",
+          "5",
+          1635
+        ],
+        [
+          "4",
+          "1",
+          1592
+        ],
+        [
+          "I",
+          "1",
+          1423
+        ],
+        [
+          "0",
+          "2",
+          1384
+        ],
+        [
+          "7",
+          "3",
+          1297
+        ],
+        [
+          "8",
+          "3",
+          1257
+        ],
+        [
+          "9",
+          "1",
+          1169
+        ],
+        [
+          "8",
+          "0",
+          1161
+        ],
+        [
+          "2",
+          "5",
+          982
+        ],
+        [
+          "O",
+          "3",
+          949
+        ],
+        [
+          "O",
+          "2",
+          819
+        ],
+        [
+          "7",
+          "1",
+          815
+        ]
+      ]
+    },
+    "phase299": {
+      "bytes": 299,
+      "sha256": "ce6cb8c864135babc07683e0be8dbf040944d7144602127457fbf4cb39c2421f",
+      "clean_correct": 57980,
+      "clean_pct": 49.843969,
+      "macro_recall_pct": 23.810096,
+      "right2_pct": 49.844829,
+      "down3_pct": 49.975499,
+      "mean_81_pct": 49.633423,
+      "worst_pct": 48.165883,
+      "worst_dy_dx": [
+        -4,
+        4
+      ],
+      "all_positions_correct_pct": 42.567678,
+      "intact_flips": 0,
+      "intact_consistency_pct": 100.0,
+      "intact_accuracy_pct": 50.169648,
+      "cropped_accuracy_pct": 49.324411,
+      "original_accuracy_on_cropped_pairs_pct": 49.658796,
+      "all_flips": 456590,
+      "groups": {
+        "digits": {
+          "n": 57918,
+          "correct": 44695,
+          "accuracy_pct": 77.169446
+        },
+        "upper": {
+          "n": 31346,
+          "correct": 6439,
+          "accuracy_pct": 20.541696
+        },
+        "lower": {
+          "n": 27059,
+          "correct": 6846,
+          "accuracy_pct": 25.30027
+        },
+        "letters": {
+          "n": 58405,
+          "correct": 13285,
+          "accuracy_pct": 22.74634
+        }
+      },
+      "clean_case_only_errors": 2045,
+      "clean_casefold_rescore_pct": 51.602005,
+      "top_errors": [
+        [
+          "O",
+          "0",
+          2207
+        ],
+        [
+          "l",
+          "1",
+          1781
+        ],
+        [
+          "I",
+          "1",
+          1028
+        ],
+        [
+          "S",
+          "5",
+          984
+        ],
+        [
+          "0",
+          "O",
+          738
+        ],
+        [
+          "9",
+          "7",
+          498
+        ],
+        [
+          "t",
+          "4",
+          497
+        ],
+        [
+          "n",
+          "M",
+          487
+        ],
+        [
+          "L",
+          "6",
+          485
+        ],
+        [
+          "3",
+          "2",
+          452
+        ],
+        [
+          "5",
+          "S",
+          443
+        ],
+        [
+          "C",
+          "e",
+          429
+        ],
+        [
+          "8",
+          "B",
+          374
+        ],
+        [
+          "T",
+          "7",
+          365
+        ],
+        [
+          "a",
+          "2",
+          341
+        ]
+      ]
+    },
+    "phase358": {
+      "bytes": 358,
+      "sha256": "e2fb8b80a972bd3d20109c37eb7c94e0d1a42c0a5ba1107bfa6630a2092401ad",
+      "clean_correct": 65271,
+      "clean_pct": 56.111861,
+      "macro_recall_pct": 28.573565,
+      "right2_pct": 56.111861,
+      "down3_pct": 56.181495,
+      "mean_81_pct": 55.851358,
+      "worst_pct": 54.23433,
+      "worst_dy_dx": [
+        -4,
+        4
+      ],
+      "all_positions_correct_pct": 48.918958,
+      "intact_flips": 0,
+      "intact_consistency_pct": 100.0,
+      "intact_accuracy_pct": 56.506067,
+      "cropped_accuracy_pct": 55.474,
+      "original_accuracy_on_cropped_pairs_pct": 55.887725,
+      "all_flips": 396732,
+      "groups": {
+        "digits": {
+          "n": 57918,
+          "correct": 47069,
+          "accuracy_pct": 81.268345
+        },
+        "upper": {
+          "n": 31346,
+          "correct": 8056,
+          "accuracy_pct": 25.700249
+        },
+        "lower": {
+          "n": 27059,
+          "correct": 10146,
+          "accuracy_pct": 37.495842
+        },
+        "letters": {
+          "n": 58405,
+          "correct": 18202,
+          "accuracy_pct": 31.16514
+        }
+      },
+      "clean_case_only_errors": 2370,
+      "clean_casefold_rescore_pct": 58.149291,
+      "top_errors": [
+        [
+          "O",
+          "0",
+          2263
+        ],
+        [
+          "l",
+          "1",
+          2043
+        ],
+        [
+          "I",
+          "1",
+          1609
+        ],
+        [
+          "0",
+          "O",
+          959
+        ],
+        [
+          "S",
+          "5",
+          751
+        ],
+        [
+          "T",
+          "7",
+          517
+        ],
+        [
+          "7",
+          "9",
+          510
+        ],
+        [
+          "V",
+          "U",
+          463
+        ],
+        [
+          "C",
+          "e",
+          406
+        ],
+        [
+          "U",
+          "4",
+          396
+        ],
+        [
+          "L",
+          "6",
+          376
+        ],
+        [
+          "D",
+          "0",
+          344
+        ],
+        [
+          "m",
+          "M",
+          339
+        ],
+        [
+          "S",
+          "2",
+          307
+        ],
+        [
+          "1",
+          "l",
+          305
+        ]
+      ]
+    },
+    "phase": {
+      "bytes": 11656,
+      "sha256": "87729c95280bca1993a26f89d586f744e0cc149d237524b4751df2e27d99beeb",
+      "clean_correct": 96073,
+      "clean_pct": 82.591577,
+      "macro_recall_pct": 67.552565,
+      "right2_pct": 82.594156,
+      "down3_pct": 82.50303,
+      "mean_81_pct": 82.257747,
+      "worst_pct": 81.114655,
+      "worst_dy_dx": [
+        4,
+        -4
+      ],
+      "all_positions_correct_pct": 76.598781,
+      "intact_flips": 0,
+      "intact_consistency_pct": 100.0,
+      "intact_accuracy_pct": 81.577046,
+      "cropped_accuracy_pct": 82.638231,
+      "original_accuracy_on_cropped_pairs_pct": 83.168413,
+      "all_flips": 169851,
+      "groups": {
+        "digits": {
+          "n": 57918,
+          "correct": 53862,
+          "accuracy_pct": 92.996996
+        },
+        "upper": {
+          "n": 31346,
+          "correct": 24081,
+          "accuracy_pct": 76.823199
+        },
+        "lower": {
+          "n": 27059,
+          "correct": 18130,
+          "accuracy_pct": 67.001737
+        },
+        "letters": {
+          "n": 58405,
+          "correct": 42211,
+          "accuracy_pct": 72.272922
+        }
+      },
+      "clean_case_only_errors": 4589,
+      "clean_casefold_rescore_pct": 86.536626,
+      "top_errors": [
+        [
+          "O",
+          "0",
+          1760
+        ],
+        [
+          "l",
+          "1",
+          1741
+        ],
+        [
+          "0",
+          "O",
+          1104
+        ],
+        [
+          "I",
+          "1",
+          1064
+        ],
+        [
+          "m",
+          "M",
+          427
+        ],
+        [
+          "S",
+          "5",
+          384
+        ],
+        [
+          "c",
+          "C",
+          382
+        ],
+        [
+          "5",
+          "S",
+          376
+        ],
+        [
+          "s",
+          "S",
+          353
+        ],
+        [
+          "u",
+          "U",
+          349
+        ],
+        [
+          "1",
+          "l",
+          343
+        ],
+        [
+          "v",
+          "V",
+          339
+        ],
+        [
+          "f",
+          "F",
+          325
+        ],
+        [
+          "q",
+          "9",
+          244
+        ],
+        [
+          "o",
+          "O",
+          231
+        ]
+      ]
+    },
+    "bispectrum": {
+      "bytes": 39680,
+      "sha256": "29b2dfab9c31ccbc526da123593e877be70bb8778998c3b390b880a44bc8b934",
+      "clean_correct": 96882,
+      "clean_pct": 83.287054,
+      "macro_recall_pct": 69.305089,
+      "right2_pct": 83.283615,
+      "down3_pct": 83.153804,
+      "mean_81_pct": 82.810486,
+      "worst_pct": 81.224693,
+      "worst_dy_dx": [
+        -4,
+        -4
+      ],
+      "all_positions_correct_pct": 76.670134,
+      "intact_flips": 0,
+      "intact_consistency_pct": 100.0,
+      "intact_accuracy_pct": 82.258424,
+      "cropped_accuracy_pct": 83.115031,
+      "original_accuracy_on_cropped_pairs_pct": 83.871907,
+      "all_flips": 181064,
+      "groups": {
+        "digits": {
+          "n": 57918,
+          "correct": 53616,
+          "accuracy_pct": 92.572257
+        },
+        "upper": {
+          "n": 31346,
+          "correct": 24490,
+          "accuracy_pct": 78.127991
+        },
+        "lower": {
+          "n": 27059,
+          "correct": 18776,
+          "accuracy_pct": 69.389113
+        },
+        "letters": {
+          "n": 58405,
+          "correct": 43266,
+          "accuracy_pct": 74.079274
+        }
+      },
+      "clean_case_only_errors": 5058,
+      "clean_casefold_rescore_pct": 87.635291,
+      "top_errors": [
+        [
+          "O",
+          "0",
+          1841
+        ],
+        [
+          "l",
+          "1",
+          1318
+        ],
+        [
+          "0",
+          "O",
+          994
+        ],
+        [
+          "1",
+          "l",
+          981
+        ],
+        [
+          "I",
+          "1",
+          687
+        ],
+        [
+          "S",
+          "5",
+          453
+        ],
+        [
+          "m",
+          "M",
+          418
+        ],
+        [
+          "c",
+          "C",
+          393
+        ],
+        [
+          "u",
+          "U",
+          384
+        ],
+        [
+          "I",
+          "l",
+          355
+        ],
+        [
+          "v",
+          "V",
+          345
+        ],
+        [
+          "s",
+          "S",
+          340
+        ],
+        [
+          "5",
+          "S",
+          288
+        ],
+        [
+          "f",
+          "F",
+          257
+        ],
+        [
+          "q",
+          "9",
+          250
+        ]
+      ]
+    }
+  }
+}
