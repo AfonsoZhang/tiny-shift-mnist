@@ -1,0 +1,92 @@
+{
+  "numpy": "2.5.0",
+  "python": "3.12.10",
+  "n": 10000,
+  "models": {
+    "mag153": {
+      "bytes": 153,
+      "key_bytes": 72,
+      "sha256": "5381346127c6873f4145f8b771a57ab586c05d1bef08e0c48a3287f6c92433e7",
+      "clean_correct": 6612,
+      "right2": 6615,
+      "down3": 6602,
+      "mean_pct": 65.94136,
+      "worst_correct": 6494,
+      "worst_dy_dx": [
+        -4,
+        4
+      ],
+      "correct_at_all": 6191,
+      "intact_pairs": 680774,
+      "intact_changes": 0
+    },
+    "phase260": {
+      "bytes": 260,
+      "key_bytes": 90,
+      "sha256": "1246c5730b621a38e27a59f506cd1128da2ca35b8cc5a9b5ae61ebe196793a71",
+      "clean_correct": 9327,
+      "right2": 9328,
+      "down3": 9302,
+      "mean_pct": 93.1179,
+      "worst_correct": 9228,
+      "worst_dy_dx": [
+        4,
+        -2
+      ],
+      "correct_at_all": 9132,
+      "intact_pairs": 680774,
+      "intact_changes": 0
+    },
+    "phase299": {
+      "bytes": 299,
+      "key_bytes": 120,
+      "sha256": "8ac6aa24ba4c247a33e3b89325b5b1b09dcbd8f30b245f3f8b7e3e39c8a15708",
+      "clean_correct": 9517,
+      "right2": 9517,
+      "down3": 9498,
+      "mean_pct": 95.06321,
+      "worst_correct": 9451,
+      "worst_dy_dx": [
+        4,
+        -1
+      ],
+      "correct_at_all": 9383,
+      "intact_pairs": 680774,
+      "intact_changes": 0
+    },
+    "phase339": {
+      "bytes": 339,
+      "key_bytes": 160,
+      "sha256": "212ab64dbded03f55a78dc6a84b4eacd6ce5f5b445818626b1a49fa8108eef5f",
+      "clean_correct": 9548,
+      "right2": 9548,
+      "down3": 9527,
+      "mean_pct": 95.37556,
+      "worst_correct": 9487,
+      "worst_dy_dx": [
+        4,
+        4
+      ],
+      "correct_at_all": 9420,
+      "intact_pairs": 680774,
+      "intact_changes": 0
+    },
+    "phase358": {
+      "bytes": 358,
+      "key_bytes": 180,
+      "sha256": "0b54643433bf42dcdebb04acf0c3b0d0cb2ee922249c3fb4d9910f956073b707",
+      "clean_correct": 9595,
+      "right2": 9594,
+      "down3": 9578,
+      "mean_pct": 95.8421,
+      "worst_correct": 9525,
+      "worst_dy_dx": [
+        4,
+        4
+      ],
+      "correct_at_all": 9480,
+      "intact_pairs": 680774,
+      "intact_changes": 0
+    }
+  }
+}
